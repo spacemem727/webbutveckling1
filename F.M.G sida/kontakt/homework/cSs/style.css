@@ -1,0 +1,83 @@
+.menu-three ul{
+    list-style-type: none;
+    background-color: dimgray;
+    padding: 0px;
+    margin: 0px;
+    overflow: hidden;
+    display: flex;
+    justify-content: space-between;
+    }
+        
+    .menu-three a{
+    color: aliceblue;
+    text-decoration: none;
+    padding: 15px;
+    display: block;
+    text-align: center;
+    }
+    
+    .menu-three a:hover{
+    background-color: rgb(80, 80, 80);
+    }
+    
+    .music{
+        display: inline-block;
+        border: 1px solid rgb(167, 167, 167);
+        background-color: aliceblue;
+        margin: 10px;
+       
+        
+    }
+
+    .music-descriptions{
+        padding: 10px;
+        text-align: center;
+        
+    }
+
+    .music:hover{
+        border: 1px solid rgb(50, 50, 50);
+    }
+
+    .music-two{
+        display: inline-block;
+        border: 1px solid rgb(167, 167, 167);
+        background-color: aliceblue;
+        margin: 10px;
+       
+        
+    }
+
+    .music-descriptions-two{
+        padding: 10px;
+        text-align: center;
+        
+    }
+
+    .music-two:hover{
+        border: 1px solid rgb(50, 50, 50);
+    }
+
+    .music-three{
+        display: inline-block;
+        border: 1px solid rgb(167, 167, 167);
+        background-color: aliceblue;
+        margin: 10px;
+       
+        
+    }
+
+    .music-descriptions-three{
+        padding: 10px;
+        text-align: center;
+        
+    }
+
+    .music-three:hover{
+        border: 1px solid rgb(50, 50, 50);
+    }
+
+
+    body{
+        background-color: rgb(46, 46, 46);
+    }
